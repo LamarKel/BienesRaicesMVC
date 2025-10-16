@@ -1,0 +1,25 @@
+{
+    "name": "user/bienesraices_inicio-poop",
+    "description": "Creando in proyecto con POO",
+    "autoload": {
+        "psr-4": {
+            "User\\BienesraicesInicioPoop\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "KeMarlez",
+            "email": "el.nini.kl@email.com"
+        }
+    ],
+    "require": {
+        "intervention/image": "^3.11"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "model\\" : "./models",
+            "MVC\\" : "./",
+            "Controllers\\" : "./controllers"
+        }
+    }
+}

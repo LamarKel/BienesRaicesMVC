@@ -1,0 +1,15 @@
+<main class="contenedor seccion">
+    <h1>Actualizar propiedad</h1>
+    <?php foreach ($errores as $error) : ?>
+        <div class="alerta error">
+            <?php echo $error; ?>
+        </div>
+    <?php endforeach; ?>
+    <a href="admin" class="boton boton-verde">Volver</a>
+
+    <form class="formulario" action="" method="POST" enctype="multipart/form-data">
+        <?php include_once __DIR__ . '/formulario.php'; ?>
+
+        <input type="submit" value="Actualizar Propiedad" class="boton boton-verde">
+    </form>
+</main>
